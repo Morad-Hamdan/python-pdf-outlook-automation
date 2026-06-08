@@ -1,0 +1,81 @@
+{
+    "_comment": "Email_Automation - Configuration example",
+    "_instructions": "Copy this file to config.json and adapt to your environment.",
+    "version": "1.0.0",
+
+    "outlook": {
+        "profile_name": "Default",
+        "inbox_folder": "Boîte de réception",
+        "processed_folder": "Processed",
+        "mark_as_read": true,
+        "move_to_processed": true,
+        "processed_folder_path": "storage/Archive"
+    },
+
+    "shared_mailbox": {
+        "name": "Shared Mailbox Name",
+        "subfolder": "Subfolder Name"
+    },
+
+    "target_sender": {
+        "email": "sender@company.com",
+        "name": "Sender Name"
+    },
+
+    "attachments": {
+        "allowed_extensions": [".pdf", ".xlsx", ".xls"],
+        "max_file_size_mb": 25,
+        "rename_pattern": "{date}_{subject}_{filename}"
+    },
+
+    "target_folders": {
+        "main_routing": "Documents/Main_Routing_Folder",
+        "secondary_routing": "Documents/Secondary_Routing_Folder",
+        "fallback": "storage/Others"
+    },
+
+    "storage": {
+        "base_dir": "storage",
+        "folders": {
+            "PDF": "storage/PDF",
+            "Excel": "storage/Excel",
+            "CSV": "storage/CSV",
+            "Others": "storage/Others",
+            "Errors": "storage/Errors",
+            "Archive": "storage/Archive"
+        }
+    },
+
+    "backup": {
+        "enabled": true,
+        "backup_dir": "backup/local_backup",
+        "max_backup_age_days": 90,
+        "preserve_structure": true
+    },
+
+    "logging": {
+        "app_log": "logs/app.log",
+        "error_log": "logs/errors.log",
+        "processed_csv": "logs/processed.csv",
+        "max_log_size_mb": 10,
+        "backup_count": 5
+    },
+
+    "scheduler": {
+        "interval_minutes": 5,
+        "run_on_startup": true
+    },
+
+    "filters": {
+        "sender_whitelist": [],
+        "sender_blacklist": [],
+        "subject_keyword_whitelist": [],
+        "subject_keyword_blacklist": []
+    },
+
+    "duplicate_check": {
+        "enabled": true,
+        "method": "name_size_date",
+        "use_hash": false
+    }
+}

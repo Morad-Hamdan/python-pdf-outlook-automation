@@ -1,0 +1,48 @@
+# Email_Automation .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Project runtime
+config.json
+*.log
+
+# Keep directory structure but ignore runtime content
+logs/*
+!logs/.gitkeep
+
+storage/*
+!storage/*/
+!storage/.gitkeep
+!storage/**/.gitkeep
+
+backup/*
+!backup/*/
+!backup/.gitkeep
+!backup/**/.gitkeep
+
+# OS
+.DS_Store
